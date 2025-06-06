@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: tabbycat\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-28 12:44-0400\n"
-"PO-Revision-Date: 2025-06-05 20:31\n"
+"PO-Revision-Date: 2025-06-06 08:52\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -19,7 +19,7 @@ msgstr ""
 
 #: adjallocation/allocators/base.py
 msgid "There are no available adjudicators. Ensure there are adjudicators who have been marked as available for this round before auto-allocating."
-msgstr ""
+msgstr "沒有可用的評審。在自動分配前，請確保已有評審被標記為本回合可用。"
 
 #: adjallocation/allocators/hungarian.py
 #, python-format
@@ -126,7 +126,7 @@ msgstr ""
 
 #: adjallocation/consumers.py
 msgid "Succesfully created new preformed panels for this round."
-msgstr ""
+msgstr "已成功為本回合建立新的預設小組。"
 
 #: adjallocation/models.py
 msgid "chair"
