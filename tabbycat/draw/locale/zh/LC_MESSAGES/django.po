@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: tabbycat\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-24 07:48+1000\n"
-"PO-Revision-Date: 2025-06-20 20:16\n"
+"PO-Revision-Date: 2025-06-20 23:19\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -218,7 +218,7 @@ msgstr ""
 
 #: draw/models.py
 msgid "debate"
-msgstr ""
+msgstr "辯論"
 
 #: draw/models.py
 msgid "debates"
@@ -239,7 +239,7 @@ msgstr ""
 
 #: draw/models.py
 msgid "team"
-msgstr ""
+msgstr "隊伍"
 
 #: draw/models.py
 msgid "side sequence"
@@ -837,7 +837,7 @@ msgstr ""
 
 #: draw/templates/draw_status_confirmed.html
 msgid "Preformed Panels"
-msgstr ""
+msgstr "已分組評審團"
 
 #: draw/templates/draw_status_confirmed.html
 #, python-format
