@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: tabbycat\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-28 12:44-0400\n"
-"PO-Revision-Date: 2025-06-20 20:16\n"
+"PO-Revision-Date: 2025-06-20 23:19\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -130,23 +130,23 @@ msgstr "已成功為本回合建立新的預設小組。"
 
 #: adjallocation/models.py
 msgid "chair"
-msgstr ""
+msgstr "主席評審"
 
 #: adjallocation/models.py
 msgid "panellist"
-msgstr ""
+msgstr "陪審評審"
 
 #: adjallocation/models.py
 msgid "trainee"
-msgstr ""
+msgstr "見習評審"
 
 #: adjallocation/models.py
 msgid "debate"
-msgstr ""
+msgstr "辯論"
 
 #: adjallocation/models.py
 msgid "adjudicator"
-msgstr ""
+msgstr "裁判"
 
 #: adjallocation/models.py
 msgid "type"
@@ -154,63 +154,63 @@ msgstr "類型"
 
 #: adjallocation/models.py
 msgid "available?"
-msgstr ""
+msgstr "是否可用？"
 
 #: adjallocation/models.py
 msgid "debate adjudicator"
-msgstr ""
+msgstr "辯論評審"
 
 #: adjallocation/models.py
 msgid "debate adjudicators"
-msgstr ""
+msgstr "辯論評審"
 
 #: adjallocation/models.py
 msgid "team"
-msgstr ""
+msgstr "隊伍"
 
 #: adjallocation/models.py
 msgid "adjudicator-team conflict"
-msgstr ""
+msgstr "評審與隊伍衝突"
 
 #: adjallocation/models.py
 msgid "adjudicator-team conflicts"
-msgstr ""
+msgstr "隊伍間衝突"
 
 #: adjallocation/models.py
 msgid "adjudicator 1"
-msgstr ""
+msgstr "評審 1"
 
 #: adjallocation/models.py
 msgid "adjudicator 2"
-msgstr ""
+msgstr "評審 2"
 
 #: adjallocation/models.py
 msgid "adjudicator-adjudicator conflict"
-msgstr ""
+msgstr "評審間衝突"
 
 #: adjallocation/models.py
 msgid "adjudicator-adjudicator conflicts"
-msgstr ""
+msgstr "評審間衝突"
 
 #: adjallocation/models.py
 msgid "institution"
-msgstr ""
+msgstr "機構"
 
 #: adjallocation/models.py
 msgid "adjudicator-institution conflict"
-msgstr ""
+msgstr "評審與機構衝突"
 
 #: adjallocation/models.py
 msgid "adjudicator-institution conflicts"
-msgstr ""
+msgstr "評審與機構衝突"
 
 #: adjallocation/models.py
 msgid "team-institution conflict"
-msgstr ""
+msgstr "隊伍與機構衝突"
 
 #: adjallocation/models.py
 msgid "team-institution conflicts"
-msgstr ""
+msgstr "隊伍與機構衝突"
 
 #: adjallocation/models.py
 msgid "round"
@@ -218,128 +218,128 @@ msgstr "回合"
 
 #: adjallocation/models.py
 msgid "importance"
-msgstr ""
+msgstr "重要程度"
 
 #: adjallocation/models.py
 msgid "minimum bracket"
-msgstr ""
+msgstr "最低分組數"
 
 #: adjallocation/models.py
 msgid "Estimate of the lowest bracket for which this panel might be"
-msgstr ""
+msgstr "預估評審小組對應的最低分組區段"
 
 #: adjallocation/models.py
 msgid "maximum bracket"
-msgstr ""
+msgstr "最高分組數"
 
 #: adjallocation/models.py
 msgid "Estimate of the highest bracket for which this panel might be"
-msgstr ""
+msgstr "預估評審小組對應的最高分組區段"
 
 #: adjallocation/models.py
 msgid "room rank"
-msgstr ""
+msgstr "賽事排行"
 
 #: adjallocation/models.py
 msgid "Sequential number of panel, not used in any algorithms"
-msgstr ""
+msgstr "評審序號，不用於任何演算法中"
 
 #: adjallocation/models.py
 msgid "liveness"
-msgstr ""
+msgstr "晉級機率"
 
 #: adjallocation/models.py
 msgid "Number of categories this room is expected to be live for"
-msgstr ""
+msgstr "在本賽場中的比賽類別數"
 
 #: adjallocation/models.py
 msgid "preformed panel"
-msgstr ""
+msgstr "已分組評審"
 
 #: adjallocation/models.py
 msgid "preformed panels"
-msgstr ""
+msgstr "已分組評審"
 
 #: adjallocation/models.py
 msgid "panel"
-msgstr ""
+msgstr "評審"
 
 #: adjallocation/models.py
 msgid "preformed panel adjudicator"
-msgstr ""
+msgstr "已分組評審團"
 
 #: adjallocation/models.py
 msgid "preformed panel adjudicators"
-msgstr ""
+msgstr "已分組評審團"
 
 #: adjallocation/preformed/base.py
 msgid "There are no preformed panels to use. Have you allocated preformed panels for this round? If not, try just auto-allocating adjudicators instead."
-msgstr ""
+msgstr "沒有可用的預設評審團。你有為本輪分配預設評審團嗎？如果沒有，請嘗試直接自動分配裁判。"
 
 #: adjallocation/templates/preformed_index.html adjallocation/views.py
 msgid "Preformed Panels"
-msgstr ""
+msgstr "已分組評審團"
 
 #: adjallocation/templates/preformed_index.html
 msgid "A preformed panel is a defined group of adjudicators that is specified for a round before its draw has been generated. You can then manually or automatically apply these panels during the normal adjudicator allocation process. This can make allocations faster or allow you to create more considered panels of adjudicators."
-msgstr ""
+msgstr "預設評審團是指在賽程抽籤產生之前，已為某輪指定的一組評審。你可以在一般的評審分配過程中，手動或自動套用這些分組。這可以加快分配速度，或讓你更有策略地組成合適的評審團。"
 
 #: adjallocation/templates/preformed_index.html
 msgid "Note that only adjudicators who have been marked as 'available' for that round will be able to be allocated for that round, so you may need to set their availability in advance."
-msgstr ""
+msgstr "請注意，只有被標記為「可參加」該輪的評審才能被分配到該輪比賽，因此你可能需要提前設定他們的可參加狀態。"
 
 #: adjallocation/templates/preformed_index.html
 #, python-format
 msgid "Edit Preformed Panels for %(round)s"
-msgstr ""
+msgstr "編輯 %(round)s 的預設評審團"
 
 #: adjallocation/utils.py
 #, python-format
 msgid "Conflict: <strong>%(adjudicator)s</strong> & <strong>%(team)s</strong> (personal)"
-msgstr ""
+msgstr "衝突：<strong>%(adjudicator)s</strong> & <strong>%(team)s</strong>（個人）"
 
 #: adjallocation/utils.py
 #, python-format
 msgid "Conflict: <strong>%(adjudicator)s</strong> & <strong>%(team)s</strong> via institution <strong>%(institution)s</strong>"
-msgstr ""
+msgstr "衝突：<strong>%(adjudicator)s</strong> & <strong>%(team)s</strong> 由於 <strong>%(institution)s</strong>"
 
 #: adjallocation/utils.py
 #, python-format
 msgid "Conflict: <strong>%(adjudicator1)s</strong> & <strong>%(adjudicator2)s</strong> (personal)"
-msgstr ""
+msgstr "衝突：<strong>%(adjudicator1)s</strong> & <strong>%(adjudicator2)s</strong>（個人）"
 
 #: adjallocation/utils.py
 #, python-format
 msgid "Conflict: <strong>%(adjudicator1)s</strong> & <strong>%(adjudicator2)s</strong> via institution <strong>%(institution)s</strong>"
-msgstr ""
+msgstr "衝突：<strong>%(adjudicator1)s</strong> & <strong>%(adjudicator2)s</strong> 由於 <strong>%(institution)s</strong>"
 
 #: adjallocation/views.py
 msgid "Male"
-msgstr ""
+msgstr "男"
 
 #: adjallocation/views.py
 msgid "Female"
-msgstr ""
+msgstr "女"
 
 #: adjallocation/views.py
 msgid "Other"
-msgstr ""
+msgstr "其他"
 
 #: adjallocation/views.py
 msgid "Unknown"
-msgstr ""
+msgstr "未知"
 
 #: adjallocation/views.py
 msgid "Edit Allocation"
-msgstr ""
+msgstr "編輯分配"
 
 #: adjallocation/views.py
 msgid "Edit Panels"
-msgstr ""
+msgstr "編輯評審"
 
 #: adjallocation/views.py
 msgid "Return to Panels Overview"
-msgstr ""
+msgstr "返回評審總覽"
 
 #: adjallocation/views.py
 msgid "Adjudicator-Team Conflicts"
