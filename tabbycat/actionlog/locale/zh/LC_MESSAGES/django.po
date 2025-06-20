@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: tabbycat\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-24 07:48+1000\n"
-"PO-Revision-Date: 2025-06-06 06:41\n"
+"PO-Revision-Date: 2025-06-20 20:16\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -303,7 +303,7 @@ msgstr "已編輯辯士分類"
 
 #: actionlog/models.py
 msgid "Created speaker"
-msgstr "已建立講者"
+msgstr "已建立辯士"
 
 #: actionlog/models.py
 msgid "Edited speaker"
@@ -323,11 +323,11 @@ msgstr "已編輯隊伍"
 
 #: actionlog/models.py
 msgid "Edited adjudicator base score"
-msgstr ""
+msgstr "已編輯評審基礎分數"
 
 #: actionlog/models.py
 msgid "Created tournament"
-msgstr ""
+msgstr "已建立賽事"
 
 #: actionlog/models.py
 msgid "Edited tournament"
@@ -335,59 +335,59 @@ msgstr "已編輯賽事"
 
 #: actionlog/models.py
 msgid "Updated adjudicator scores in bulk"
-msgstr ""
+msgstr "已批次更新評審分數"
 
 #: actionlog/models.py
 msgid "Invited user to the instance"
-msgstr ""
+msgstr "已邀請使用者加入此實例"
 
 #: actionlog/models.py
 msgid "Edited room categories"
-msgstr ""
+msgstr "已編輯場地分類"
 
 #: actionlog/models.py
 msgid "Created room category"
-msgstr ""
+msgstr "已建立場地分類"
 
 #: actionlog/models.py
 msgid "Edited room constraints"
-msgstr ""
+msgstr "已編輯場地限制條件"
 
 #: actionlog/models.py
 msgid "Created room"
-msgstr ""
+msgstr "已建立房間"
 
 #: actionlog/models.py
 msgid "Edited room"
-msgstr ""
+msgstr "已編輯房間"
 
 #: actionlog/models.py
 msgid "Auto-allocated rooms"
-msgstr ""
+msgstr "已自動分配場地"
 
 #: actionlog/models.py
 msgid "Saved a room manual edit"
-msgstr ""
+msgstr "已儲存手動編輯場地"
 
 #: actionlog/models.py
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: actionlog/models.py
 msgid "Web"
-msgstr ""
+msgstr "網頁"
 
 #: actionlog/models.py
 msgid "type"
-msgstr ""
+msgstr "類型"
 
 #: actionlog/models.py
 msgid "timestamp"
-msgstr ""
+msgstr "時間戳"
 
 #: actionlog/models.py
 msgid "user"
-msgstr ""
+msgstr "使用者"
 
 #: actionlog/models.py
 msgid "IP address"
@@ -395,37 +395,37 @@ msgstr ""
 
 #: actionlog/models.py
 msgid "tournament"
-msgstr ""
+msgstr "競賽"
 
 #: actionlog/models.py
 msgid "round"
-msgstr ""
+msgstr "回合"
 
 #: actionlog/models.py
 msgid "content type"
-msgstr ""
+msgstr "內容類別"
 
 #: actionlog/models.py
 msgid "object ID"
-msgstr ""
+msgstr "物件 ID"
 
 #: actionlog/models.py
 msgid "agent"
-msgstr ""
+msgstr "代理"
 
 #: actionlog/models.py
 msgid "action log"
-msgstr ""
+msgstr "動作紀錄"
 
 #: actionlog/models.py
 msgid "action log entries"
-msgstr ""
+msgstr "操作紀錄項目"
 
 #: actionlog/models.py
 msgid "All log entries require at least one of a user and an IP address."
-msgstr ""
+msgstr "所有操作紀錄項目至少需要包含使用者或 IP 位址。"
 
 #: actionlog/models.py
 msgid "anonymous"
-msgstr ""
+msgstr "匿名"
 
