@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: tabbycat\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-24 07:48+1000\n"
-"PO-Revision-Date: 2025-06-20 20:16\n"
+"PO-Revision-Date: 2025-06-20 23:19\n"
 "Last-Translator: philip_tc\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -95,7 +95,7 @@ msgstr ""
 
 #: participants/models.py
 msgid "institution"
-msgstr ""
+msgstr "機構"
 
 #: participants/models.py
 msgid "institutions"
@@ -301,7 +301,7 @@ msgstr ""
 
 #: participants/models.py
 msgid "team"
-msgstr ""
+msgstr "隊伍"
 
 #: participants/models.py
 msgid "teams"
@@ -365,7 +365,7 @@ msgstr ""
 
 #: participants/models.py
 msgid "adjudicator"
-msgstr ""
+msgstr "裁判"
 
 #: participants/models.py
 msgid "adjudicators"
