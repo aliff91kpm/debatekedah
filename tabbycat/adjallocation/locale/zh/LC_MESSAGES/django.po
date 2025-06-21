@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: tabbycat\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-28 12:44-0400\n"
-"PO-Revision-Date: 2025-06-20 23:19\n"
+"PO-Revision-Date: 2025-06-21 02:54\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -343,97 +343,97 @@ msgstr "返回評審總覽"
 
 #: adjallocation/views.py
 msgid "Adjudicator-Team Conflicts"
-msgstr ""
+msgstr "儲存裁判與隊伍衝突紀錄"
 
 #: adjallocation/views.py
 msgid "Save Adjudicator-Team Conflicts"
-msgstr ""
+msgstr "儲存裁判與隊伍衝突紀錄"
 
 #: adjallocation/views.py
 #, python-format
 msgid "Saved %(count)d adjudicator-team conflict."
 msgid_plural "Saved %(count)d adjudicator-team conflicts."
-msgstr[0] ""
+msgstr[0] "已儲存 %(count)d 筆裁判與隊伍衝突紀錄。"
 
 #: adjallocation/views.py
 #, python-format
 msgid "Deleted %(count)d adjudicator-team conflict."
 msgid_plural "Deleted %(count)d adjudicator-team conflicts."
-msgstr[0] ""
+msgstr[0] "已刪除 %(count)d 筆評審與隊伍衝突紀錄。"
 
 #: adjallocation/views.py
 msgid "No changes were made to adjudicator-team conflicts."
-msgstr ""
+msgstr "裁判與隊伍衝突紀錄沒有變更。"
 
 #: adjallocation/views.py
 msgid "Adjudicator-Adjudicator Conflicts"
-msgstr ""
+msgstr "評審間衝突紀錄"
 
 #: adjallocation/views.py
 msgid "Save Adjudicator-Adjudicator Conflicts"
-msgstr ""
+msgstr "儲存評審間衝突紀錄"
 
 #: adjallocation/views.py
 #, python-format
 msgid "Saved %(count)d adjudicator-adjudicator conflict."
 msgid_plural "Saved %(count)d adjudicator-adjudicator conflicts."
-msgstr[0] ""
+msgstr[0] "已儲存 %(count)d 筆評審間衝突紀錄。"
 
 #: adjallocation/views.py
 #, python-format
 msgid "Deleted %(count)d adjudicator-adjudicator conflict."
 msgid_plural "Deleted %(count)d adjudicator-adjudicator conflicts."
-msgstr[0] ""
+msgstr[0] "已刪除 %(count)d 筆評審間衝突紀錄。"
 
 #: adjallocation/views.py
 msgid "No changes were made to adjudicator-adjudicator conflicts."
-msgstr ""
+msgstr "評審間衝突紀錄沒有變更。"
 
 #: adjallocation/views.py
 msgid "Adjudicator-Institution Conflicts"
-msgstr ""
+msgstr "評審與機構間衝突"
 
 #: adjallocation/views.py
 msgid "Save Adjudicator-Institution Conflicts"
-msgstr ""
+msgstr "儲存評審與機構間衝突"
 
 #: adjallocation/views.py
 #, python-format
 msgid "Saved %(count)d adjudicator-institution conflict."
 msgid_plural "Saved %(count)d adjudicator-institution conflicts."
-msgstr[0] ""
+msgstr[0] "已儲存 %(count)d 筆評審與機構間衝突。"
 
 #: adjallocation/views.py
 #, python-format
 msgid "Deleted %(count)d adjudicator-institution conflict."
 msgid_plural "Deleted %(count)d adjudicator-institution conflicts."
-msgstr[0] ""
+msgstr[0] "已刪除 %(count)d 筆評審與機構間衝突。"
 
 #: adjallocation/views.py
 msgid "No changes were made to adjudicator-institution conflicts."
-msgstr ""
+msgstr "評審與機構間衝突紀錄沒有變更。"
 
 #: adjallocation/views.py
 msgid "Team-Institution Conflicts"
-msgstr ""
+msgstr "隊伍與機構衝突"
 
 #: adjallocation/views.py
 msgid "Save Team-Institution Conflicts"
-msgstr ""
+msgstr "儲存隊伍與機構衝突"
 
 #: adjallocation/views.py
 #, python-format
 msgid "Saved %(count)d team-institution conflict."
 msgid_plural "Saved %(count)d team-institution conflicts."
-msgstr[0] ""
+msgstr[0] "已儲存 %(count)d 筆隊伍與機構間衝突。"
 
 #: adjallocation/views.py
 #, python-format
 msgid "Deleted %(count)d team-institution conflict."
 msgid_plural "Deleted %(count)d team-institution conflicts."
-msgstr[0] ""
+msgstr[0] "已刪除 %(count)d 筆隊伍與機構間衝突。"
 
 #: adjallocation/views.py
 msgid "No changes were made to team-institution conflicts."
-msgstr ""
+msgstr "隊伍與機構間衝突紀錄沒有變更。"
 
